@@ -1,7 +1,6 @@
 
 ### Walaa Alsaegh |  Statistics & Data Science 👋
-<!--
-**walaab2003-gif/walaab2003-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 Statistics and Data Science graduate from the University of Bahrain and Data Science Fellow at General Assembly Bahrain with hands-on experience in predictive modeling, statistical analysis, and interactive visualization. Skilled in Python, SQL, R, and Streamlit to turn complex datasets into practical insights, and seeking entry-level roles in Data Science, Data Analytics, or Machine Learning.
 
